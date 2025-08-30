@@ -1,0 +1,13 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@0glabs/0g-serving-broker": "^0.3.3",
+    "@0glabs/0g-ts-sdk": "^0.3.1",
+    "@types/crypto-js": "4.2.2",
+    "crypto-js": "4.2.0",
+    "ethers": "^6.13.1"
+  },
+  "scripts": {
+    "start": "ts-node --compiler-options '{\"module\":\"esnext\",\"moduleResolution\":\"bundler\"}' script.ts"
+  }
+}
